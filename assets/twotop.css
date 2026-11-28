@@ -18,7 +18,7 @@
   display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.5rem 2rem; align-items: center;
   padding-block: clamp(2.5rem, 7vw, 4.5rem);
 }
-.tt-hero img { width: clamp(5.5rem, 16vw, 8rem); height: auto; border-radius: 22%; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+.tt-hero img { width: clamp(5.5rem, 16vw, 8rem); height: auto; border-radius: 22%; box-shadow: 0 2px 4px rgba(0,0,0,.35), 0 16px 40px rgba(0,0,0,.5); }
 .tt-hero h1 { margin: 0; font: 800 clamp(2.75rem, 9vw, 4.75rem)/0.95 var(--display); text-transform: uppercase; letter-spacing: 0.01em; }
 .tt-hero p { margin: 0.75rem 0 0; font-size: 1.1875rem; max-width: 30rem; }
 .ticket {
